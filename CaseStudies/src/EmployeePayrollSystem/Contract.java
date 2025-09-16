@@ -1,0 +1,22 @@
+package EmployeePayrollSystem;
+
+public class Contract extends Employee{
+	private int salary;
+	public Contract(String name, String id) {
+		super(name,id);
+		salary=2000;
+	}
+	public void calculateSalary() {
+		setSalary(salary+100);
+		System.out.println("New salary:"+getSalary());
+	}
+	public void show() {
+		System.out.println(getName()+" "+getEid()+" "+getSalary());
+	}
+	public int getSalary() {
+		return salary;
+	}
+	public void setSalary(int salary) {
+		this.salary = salary;
+	}
+}

@@ -1,0 +1,11 @@
+Student Enrollment System
+
+You are designing a student enrollment system for a university:
+
+Each student has a unique roll number.
+
+Students may enroll in multiple courses, but no course should have duplicate student entries.
+
+You need to quickly check if a student is already enrolled in a course.
+
+Sometimes, you want to print the enrolled students in the order they registered.

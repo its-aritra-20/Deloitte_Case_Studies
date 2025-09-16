@@ -1,0 +1,11 @@
+Online Shopping Cart
+
+In an e-commerce system:
+
+A shopping cart should store items selected by a user.
+
+A user cannot add duplicate products, but the order of adding must be preserved.
+
+Each product has a unique product ID and a quantity.
+
+You also want to list all products sorted by their product ID.

@@ -1,0 +1,11 @@
+Library Management System
+
+A library needs to manage books:
+
+Each book has a unique ISBN number.
+
+Books should be stored in a way to allow quick searching by ISBN.
+
+You also want to display books sorted by their title sometimes.
+
+No duplicate ISBN numbers are allowed.
